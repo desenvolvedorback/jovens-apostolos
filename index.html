@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jovens Apóstolos | Pescando Homens</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://files.catbox.moe/y6721d.jpg">
+    <link rel="apple-touch-icon" href="https://files.catbox.moe/y6721d.jpg">
+
+    <!-- Metatags para SEO e Redes Sociais (Open Graph) -->
+    <meta property="og:title" content="Jovens Apóstolos | Pescando homens, indo contra a maré!">
+    <meta property="og:description" content="Bem-vindo aos Jovens Apóstolos da Paróquia Nossa Senhora Menina. Vem viver a fé, a Crisma e a comunidade com a gente!">
+    <meta property="og:image" content="https://files.catbox.moe/y6721d.jpg">
+    <meta property="og:url" content="LINK_DO_SEU_SITE_AQUI">
+    <meta property="og:type" content="website">
+
+    <!-- Metatags extras para Twitter/X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jovens Apóstolos">
+    <meta name="twitter:description" content="Jovens Apóstolos - Paróquia Nossa Senhora Menina, Botucatu/SP">
+    <meta name="twitter:image" content="https://files.catbox.moe/y6721d.jpg">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS (via CDN para manter no único arquivo) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração Customizada do Tailwind com a Paleta do Cliente -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ja: {
+                            purple: '#69139C',     /* Roxo Principal */
+                            dark: '#31064D',       /* Roxo Escuro */
+                            medium: '#4d0e73',     /* Roxo Intermediário */
+                            yellow: '#F7D21C',     /* Amarelo Destaque */
+                            ice: '#FDF8FD',        /* Branco Gelo */
+                        }
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'neon': '0 0 15px rgba(247, 210, 28, 0.5)',
+                        'glow': '0 0 40px rgba(105, 19, 156, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #31064D;
+            color: #FDF8FD;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #31064D; }
+        ::-webkit-scrollbar-thumb { background: #F7D21C; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #e0be17; }
+
+        /* Utilitários de Animação de Entrada */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Efeito de Vidro (Glassmorphism) */
+        .glass {
+            background: rgba(253, 248, 253, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(253, 248, 253, 0.1);
+        }
+
+        .glass-purple {
+            background: rgba(105, 19, 156, 0.3);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(247, 210, 28, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-ja-yellow selection:text-ja-dark">
+
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 py-4 px-6 md:px-12 glass border-b-0 border-ja-yellow/20">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full border-2 border-ja-yellow overflow-hidden shadow-neon group-hover:scale-110 transition-transform">
+                    <img src="https://files.catbox.moe/y6721d.jpg" alt="Logo Jovens Apóstolos" class="w-full h-full object-cover">
+                </div>
+                <span class="font-bold text-lg text-ja-ice tracking-wider">Jovens<span class="text-ja-yellow">Apóstolos</span></span>
+            </a>
+
+
+            <!-- 💻 Feito por Davi Leonardo 5514991023986-->
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex gap-8 items-center">
+                <a href="#sobre" class="text-sm font-medium hover:text-ja-yellow transition-colors uppercase tracking-widest relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-ja-yellow after:transition-all hover:after:w-full">Propósito</a>
+                <a href="#crisma" class="text-sm font-medium hover:text-ja-yellow transition-colors uppercase tracking-widest relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-ja-yellow after:transition-all hover:after:w-full">Crisma</a>
+                <a href="#vivencia" class="text-sm font-medium hover:text-ja-yellow transition-colors uppercase tracking-widest relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-ja-yellow after:transition-all hover:after:w-full">Vivência</a>
+                <a href="#equipe" class="text-sm font-medium hover:text-ja-yellow transition-colors uppercase tracking-widest relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-0.5 after:bg-ja-yellow after:transition-all hover:after:w-full">Nossa Família</a>
+                <a href="#paroquia" class="bg-ja-yellow text-ja-dark px-5 py-2 rounded-full font-bold text-sm hover:bg-ja-ice hover:-translate-y-1 transition-all shadow-lg">Visitar Paróquia</a>
+            </nav>
+
+            <!-- Botão Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden text-ja-ice text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 bg-ja-dark/95 backdrop-blur-xl flex flex-col justify-center items-center gap-8 -translate-y-full transition-transform duration-300 z-40 h-screen">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-3xl text-ja-yellow">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="#sobre" class="mobile-link text-2xl font-bold uppercase tracking-widest hover:text-ja-yellow">Propósito</a>
+            <a href="#crisma" class="mobile-link text-2xl font-bold uppercase tracking-widest hover:text-ja-yellow">Crisma</a>
+            <a href="#vivencia" class="mobile-link text-2xl font-bold uppercase tracking-widest hover:text-ja-yellow">Vivência</a>
+            <a href="#equipe" class="mobile-link text-2xl font-bold uppercase tracking-widest hover:text-ja-yellow">Nossa Família</a>
+            <a href="#paroquia" class="mobile-link text-2xl font-bold uppercase tracking-widest text-ja-yellow">Como Chegar</a>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-gradient-to-b from-ja-dark via-ja-purple to-ja-dark">
+        <!-- Elementos de fundo abstratos -->
+        <div class="absolute top-1/4 left-10 w-64 h-64 bg-ja-yellow/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-ja-purple/40 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center reveal">
+            <div class="w-32 h-32 md:w-48 md:h-48 mx-auto mb-8 rounded-full border-4 border-ja-yellow p-1 shadow-glow relative">
+                <img src="https://files.catbox.moe/y6721d.jpg" alt="Logo Jovens Apóstolos" class="w-full h-full rounded-full object-cover">
+                <!-- Distintivo/Badge -->
+                <div class="absolute -bottom-2 -right-2 bg-ja-yellow text-ja-dark text-xs font-bold px-3 py-1 rounded-full shadow-lg">
+                    @jovensapostolos._
+                </div>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight">
+                O mundo precisa de <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-ja-yellow to-yellow-200">santos de calça jeans</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-ja-ice/80 max-w-2xl mx-auto mb-10 font-light">
+                Pescando homens e indo contra a maré. Mais do que um grupo de jovens, somos luz que guia e evangelizadores no mundo real e digital.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#crisma" class="w-full sm:w-auto px-8 py-4 bg-ja-yellow text-ja-dark rounded-full font-bold text-lg hover:bg-ja-ice hover:shadow-neon transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="fas fa-dove"></i> Vem pra Crisma
+                </a>
+                <a href="https://www.instagram.com/jovensapostolos._/" target="_blank" class="w-full sm:w-auto px-8 py-4 border-2 border-ja-yellow text-ja-yellow rounded-full font-bold text-lg hover:bg-ja-yellow hover:text-ja-dark transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fab fa-instagram text-xl"></i> Nosso Instagram
+                </a>
+            </div>
+        </div>
+        
+        <!-- Arrow Down -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#sobre" class="text-ja-yellow/70 hover:text-ja-yellow text-3xl"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 bg-ja-dark relative">
+        <div class="max-w-6xl mx-auto px-6 reveal">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <!-- Lado Esquerdo: Reflexão -->
+                <div class="glass p-8 md:p-12 rounded-3xl border-l-4 border-l-ja-yellow relative">
+                    <i class="fas fa-quote-left text-4xl text-ja-yellow/20 absolute top-6 left-6"></i>
+                    <h2 class="text-3xl font-bold mb-6 text-ja-yellow">A gente olha pra Judas...</h2>
+                    <p class="text-lg text-ja-ice/90 leading-relaxed mb-4">
+                        ...e pensa: <em>“como ele teve coragem de trair Jesus?”</em><br>
+                        Olha pra Pedro e pensa: <em>“como ele negou Cristo depois de tudo?”</em>
+                    </p>
+                    <p class="text-xl font-semibold mt-6 mb-4">Mas… e nós?</p>
+                    <ul class="space-y-2 text-ja-ice/80">
+                        <li class="flex items-center gap-2"><i class="fas fa-times text-ja-yellow text-sm"></i> Porque às vezes não são 30 moedas.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-times text-ja-yellow text-sm"></i> É só um pecado “pequeno”.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-times text-ja-yellow text-sm"></i> Uma oração deixada de lado.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-times text-ja-yellow text-sm"></i> Uma fé escondida por vergonha.</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-times text-ja-yellow text-sm"></i> Uma troca de Jesus por algo passageiro.</li>
+                    </ul>
+                </div>
+
+                <!-- Lado Direito: Identidade -->
+                <div>
+                    <h3 class="text-sm uppercase tracking-[0.3em] text-ja-yellow font-bold mb-2">Nosso Propósito</h3>
+                    <h2 class="text-4xl font-black mb-6">Sal na terra e<br>Luz no mundo 💡</h2>
+                    <p class="text-ja-ice/80 text-lg mb-6 leading-relaxed">
+                        No <strong>Jovens Apóstolos</strong>, entendemos que seguir a Cristo é um desafio diário. Não somos perfeitos, mas decidimos não trocar Jesus por nada passageiro.
+                    </p>
+                    <p class="text-ja-ice/80 text-lg mb-8 leading-relaxed">
+                        Nossa missão é simples e urgente:
+                    </p>
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-center gap-4 glass p-4 rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-ja-yellow text-ja-dark flex items-center justify-center text-xl shrink-0">🎣</div>
+                            <p class="font-medium">Pescando homens, indo contra a maré!</p>
+                        </div>
+                        <div class="flex items-center gap-4 glass p-4 rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-ja-yellow text-ja-dark flex items-center justify-center text-xl shrink-0">🧭</div>
+                            <p class="font-medium">Sendo bússola e luz que guia na escuridão.</p>
+                        </div>
+                        <div class="flex items-center gap-4 glass p-4 rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-ja-yellow text-ja-dark flex items-center justify-center text-xl shrink-0">📱</div>
+                            <p class="font-medium">Evangelizando com força pelas redes sociais.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="crisma" class="py-20 relative overflow-hidden bg-ja-purple">
+        <!-- SVG Pattern Background (Waves) -->
+        <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'#F7D21C\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 relative z-10 text-center reveal">
+            <i class="fas fa-fire text-6xl text-ja-yellow mb-6 drop-shadow-lg"></i>
+            <h2 class="text-4xl md:text-5xl font-black mb-6 text-white drop-shadow-md">A Crisma não é só um sacramento...</h2>
+            <p class="text-xl md:text-2xl font-light mb-8 max-w-3xl mx-auto text-ja-ice">
+                É o momento de assumir quem você é em Deus. É deixar o <strong class="text-ja-yellow font-bold">Espírito Santo</strong> te fortalecer, te guiar e te enviar para viver uma fé de verdade, sem medo e sem vergonha.
+            </p>
+            
+            <div class="glass-purple inline-block p-8 rounded-3xl mx-auto border-2 border-ja-yellow/50 shadow-2xl">
+                <h3 class="text-2xl font-bold text-ja-yellow mb-2">Fila proxima Crisma!</h3>
+                <p class="text-lg mb-6">Para jovens com idade de <strong>13 a 17 anos</strong>.</p>
+                <p class="mb-8 text-sm opacity-90 max-w-md mx-auto">
+                    Se você sente que falta algo... talvez seja exatamente isso. A Igreja precisa de você. Deus te chama! Vem viver esse retiro inicial cheio de amor, jogos e oração.
+                </p>
+                <!-- O botão poderia levar a um Google Forms real, como sugerido nos posts -->
+                <a href="https://www.instagram.com/nsm.crisma?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="inline-flex items-center gap-2 px-8 py-4 bg-ja-yellow text-ja-dark font-bold text-lg uppercase tracking-wide rounded-full hover:scale-105 transition-transform shadow-lg">
+                    Quero Confirmar Minha Fé <i class="fas fa-arrow-right"></i>
+                </a>
+                <p class="mt-4 text-xs font-light opacity-75">Local: Paróquia Nossa Senhora Menina</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vivencia" class="py-24 bg-gradient-to-b from-ja-dark to-ja-purple/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h3 class="text-ja-yellow uppercase tracking-widest font-bold text-sm mb-2">Nossa Caminhada</h3>
+                <h2 class="text-4xl font-black">O que vivemos e partilhamos</h2>
+                <p class="mt-4 text-ja-ice/70 max-w-2xl mx-auto">Para nós, a vivência da Igreja Católica não é parada. Celebramos cada tempo litúrgico com intensidade.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Semana Santa & Liturgia -->
+                <div class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 reveal group">
+                    <div class="w-16 h-16 rounded-full bg-ja-purple flex items-center justify-center text-3xl mb-6 text-ja-yellow group-hover:scale-110 transition-transform">
+                        <i class="fas fa-cross"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Liturgia Viva</h3>
+                    <p class="text-ja-ice/80 text-sm mb-4 leading-relaxed">
+                        Vivemos a <strong>Semana Santa</strong> do jeito certo. A Procissão do Encontro, as Cinzas, a Quaresma. Aprendemos que nem sempre vamos entender tudo, mas somos chamados a permanecer com Deus.
+                    </p>
+                    <span class="text-xs text-ja-yellow font-bold uppercase tracking-wider">A Morte não venceu</span>
+                </div>
+
+                <!-- Card 2: Adoração e Eucaristia -->
+                <div class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 reveal group delay-100">
+                    <div class="w-16 h-16 rounded-full bg-ja-purple flex items-center justify-center text-3xl mb-6 text-ja-yellow group-hover:scale-110 transition-transform">
+                        <i class="fas fa-bread-slice"></i> <!-- Usando ícone que lembra pão/eucaristia ou hóstia (fas fa-sun tbm serve para ostensório) -->
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Adoração Diária</h3>
+                    <p class="text-ja-ice/80 text-sm mb-4 leading-relaxed">
+                        Do <strong>Corpus Christi</strong> ao poderoso <strong>Cerco de Jericó</strong>. São dias pedindo que Deus derrube as muralhas do medo, da ansiedade e do pecado através de Jesus Eucarístico.
+                    </p>
+                    <span class="text-xs text-ja-yellow font-bold uppercase tracking-wider">Muralhas caindo</span>
+                </div>
+
+                <!-- Card 3: Devoção aos Santos -->
+                <div class="glass p-8 rounded-3xl hover:-translate-y-2 transition-transform duration-300 reveal group delay-200">
+                    <div class="w-16 h-16 rounded-full bg-ja-purple flex items-center justify-center text-3xl mb-6 text-ja-yellow group-hover:scale-110 transition-transform">
+                        <i class="fas fa-pray"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-white">Nossos Intercessores</h3>
+                    <p class="text-ja-ice/80 text-sm mb-4 leading-relaxed">
+                        O mês de Maio para nossa Mãezinha. O exemplo de <strong>São José</strong>. O silêncio de <strong>Santa Escolástica</strong> pedindo para focar nas 'coisas do Alto'. Não caminhamos sozinhos!
+                    </p>
+                    <span class="text-xs text-ja-yellow font-bold uppercase tracking-wider">Comunhão dos Santos</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="equipe" class="py-24 bg-ja-dark relative overflow-hidden">
+        <!-- Elemento Decorativo -->
+        <div class="absolute right-0 top-0 w-1/3 h-full bg-ja-purple/10 skew-x-12 transform origin-top-right"></div>
+        
+        <div class="max-w-6xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <i class="fas fa-users text-4xl text-ja-yellow mb-4"></i>
+                <h2 class="text-4xl font-black mb-4">Nossa Família</h2>
+                <p class="text-lg text-ja-ice/80 max-w-2xl mx-auto">
+                    Muito além de uma "equipe", somos irmãos unidos por Cristo. E não poderíamos fazer nada sem o apoio e o carinho do nosso pároco, <strong>Padre Gustavo</strong>, que nos impulsiona a continuar evangelizando!
+                </p>
+            </div>
+
+            <!-- Grid de Nomes (Design criativo usando tags/cards já que não temos as fotos) -->
+            <div class="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto reveal">
+                <!-- Padre Destaque -->
+                <div class="w-full text-center mb-6">
+                    <span class="inline-block px-8 py-3 bg-ja-purple border border-ja-yellow rounded-full text-lg font-bold shadow-lg">
+                        <i class="fas fa-user-tie mr-2 text-ja-yellow"></i> Padre Gustavo <span class="text-sm font-normal opacity-75">(Pároco)</span>
+                    </span>
+                </div>
+                
+                <!-- Membros -->
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Tio Junior
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Pedro Sales <span class="text-xs text-ja-yellow ml-1">(Novo!)</span>
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Pezão
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Duda
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Isa
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Larinha
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Fumagalli
+                </span>
+                <span class="px-6 py-3 glass rounded-full text-md font-medium hover:bg-ja-yellow hover:text-ja-dark transition-colors cursor-default">
+                    Tigué
+                </span>
+            </div>
+            
+            <div class="mt-12 text-center reveal">
+                <p class="italic text-ja-ice/60 text-sm">"Mostrando que nós jovens também podemos seguir o caminho de Cristo! 💜"</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="paroquia" class="py-0 relative">
+        <!-- Divisão Diagonal -->
+        <div class="w-full h-16 bg-ja-dark" style="clip-path: polygon(0 0, 100% 0, 100% 100%, 0 0);"></div>
+        
+        <div class="bg-ja-purple pt-16 pb-20 px-6">
+            <div class="max-w-5xl mx-auto bg-ja-dark rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row reveal border border-ja-yellow/20">
+                
+                <!-- Info Paróquia -->
+                <div class="p-10 md:w-1/2 flex flex-col justify-center">
+                    <h3 class="text-sm uppercase tracking-widest text-ja-yellow font-bold mb-2">Nossa Casa</h3>
+                    <h2 class="text-3xl font-black mb-4">Paróquia Nossa Senhora Menina</h2>
+                    <p class="text-ja-ice/80 mb-8 leading-relaxed">
+                        Bem-vindo à nossa comunidade! Aqui, partilhamos a fé e celebramos a Eucaristia juntos.
+
+Missas:
+🗓️ Seg, Ter, Qui, Sex: 19h | Qua: 15h
+ Sáb: 18h | Dom: 8h, 9h30, 11h, 19h30
+
+Esperamos você para o retiro de Crisma ou para nossas celebrações!
+                    </p>
+                    
+                    <div class="flex items-center gap-4 mb-8 text-ja-ice/90">
+                        <div class="w-10 h-10 rounded-full bg-ja-yellow/20 flex items-center justify-center text-ja-yellow">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold">Botucatu - SP</p>
+                            <p class="text-sm opacity-70">Acesse o mapa para rota exata</p>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.app.goo.gl/Yndyr48jR7Xk75CH7" target="_blank" class="w-full text-center px-6 py-4 border-2 border-ja-yellow text-ja-yellow rounded-xl font-bold hover:bg-ja-yellow hover:text-ja-dark transition-colors uppercase tracking-wider">
+                        Como Chegar no Mapa
+                    </a>
+                </div>
+                
+                <!-- Mapa Visual (Falso Iframe por estética, leva pro link real) -->
+                <a href="https://maps.app.goo.gl/Yndyr48jR7Xk75CH7" target="_blank" class="md:w-1/2 bg-[#2a0542] min-h-[300px] md:min-h-full flex flex-col items-center justify-center group relative overflow-hidden">
+                    <!-- Background texture map -->
+                    <div class="absolute inset-0 opacity-20 group-hover:scale-110 transition-transform duration-700" style="background-image: radial-gradient(circle at center, #F7D21C 1px, transparent 1px); background-size: 20px 20px;"></div>
+                    
+                    <div class="relative z-10 text-center p-6">
+                        <i class="fas fa-map-marked-alt text-6xl text-ja-yellow mb-4 group-hover:-translate-y-2 transition-transform duration-300"></i>
+                        <h4 class="text-2xl font-bold text-white mb-2">Abrir Google Maps</h4>
+                        <p class="text-ja-ice/70 text-sm">Clique para traçar a rota</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#1a0329] pt-16 pb-8 border-t border-ja-yellow/10">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col items-center text-center">
+            
+            <a href="#inicio" class="flex items-center gap-3 mb-8 opacity-80 hover:opacity-100 transition-opacity">
+                <img src="https://files.catbox.moe/y6721d.jpg" alt="Logo" class="w-10 h-10 rounded-full border border-ja-yellow">
+                <span class="font-bold text-lg">Jovens<span class="text-ja-yellow">Apóstolos</span></span>
+            </a>
+
+            <div class="flex gap-4 mb-10">
+                <a href="https://www.instagram.com/jovensapostolos._/" target="_blank" class="w-12 h-12 rounded-full bg-ja-dark flex items-center justify-center text-xl text-ja-ice hover:bg-ja-yellow hover:text-ja-dark hover:-translate-y-1 transition-all border border-ja-ice/10 hover:border-ja-yellow shadow-lg">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <!-- Espaço para mais redes sociais no futuro -->
+            </div>
+
+            <div class="w-full h-px bg-gradient-to-r from-transparent via-ja-yellow/20 to-transparent mb-8"></div>
+
+            <p class="text-ja-ice/50 text-sm font-light">
+                &copy; 2026 Jovens Apóstolos. Todos os direitos reservados.
+            </p>
+            <p class="text-ja-ice/30 text-xs mt-2 font-light">
+                Desenvolvido com fé e código em Botucatu, SP.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. Lógica do Menu Mobile
+            const btnMenu = document.getElementById('mobile-menu-btn');
+            const btnClose = document.getElementById('close-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+            const navbar = document.getElementById('navbar');
+
+            function toggleMenu() {
+                if (menu.classList.contains('-translate-y-full')) {
+                    menu.classList.remove('-translate-y-full');
+                    menu.classList.add('translate-y-0');
+                    document.body.style.overflow = 'hidden'; // Impede scroll
+                } else {
+                    menu.classList.add('-translate-y-full');
+                    menu.classList.remove('translate-y-0');
+                    document.body.style.overflow = 'auto'; // Volta scroll
+                }
+            }
+
+            btnMenu.addEventListener('click', toggleMenu);
+            btnClose.addEventListener('click', toggleMenu);
+            
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', toggleMenu);
+            });
+
+            // 2. Navbar Background on Scroll
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('bg-ja-dark/95', 'shadow-lg');
+                    navbar.classList.remove('border-b-0');
+                } else {
+                    navbar.classList.remove('bg-ja-dark/95', 'shadow-lg');
+                    navbar.classList.add('border-b-0');
+                }
+            });
+
+            // 3. Scroll Reveal Animation (Intersection Observer)
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // Anima apenas uma vez
+                    }
+                });
+            };
+
+            const revealOptions = {
+                threshold: 0.15, // 15% do elemento visível
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
+
+            revealElements.forEach(el => {
+                revealObserver.observe(el);
+            });
+        });
+    </script>
+
+    <script>
+  console.log(
+    "%c 💻 Feito por Davi Leonardo 5514991023986 %c",
+    "color: white; background: #333; font-size: 16px; padding: 5px; border-radius: 5px;",
+    "" // Isso é para resetar o estilo para o texto normal
+  );
+</script>
+</body>
+</html>
